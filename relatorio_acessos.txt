@@ -1,0 +1,78 @@
+
+=================================================================
+1. ALERTAS DE FORÇA BRUTA
+=================================================================
+
+IP: 203.0.113.50 | Quantidade: 4
+Data inicio: 2026-11-11 17:25:24
+Data fim: 2026-11-11 17:31:54
+Intervalo de tempo: 0:06:30
+
+=================================================================
+2. ESTATÍSTICAS DE ACESSO
+=================================================================
+
+ Contas distintas acessadas por IP:
+  - 203.0.113.50    | 5 conta(s)
+  - 186.237.136.0   | 1 conta(s)
+  - 198.51.100.20   | 1 conta(s)
+  - 192.0.2.10      | 1 conta(s)
+  - 200.0.128.65    | 1 conta(s)
+  - 200.134.0.9     | 1 conta(s)
+
+ Falhas por IP:
+  - 203.0.113.50    | 6 falha(s)
+  - 200.134.0.9     | 5 falha(s)
+  - 186.237.136.0   | 2 falha(s)
+  - 200.0.128.65    | 2 falha(s)
+  - 192.0.2.10      | 1 falha(s)
+  - 198.51.100.20   | 1 falha(s)
+
+ Falhas por usuario:
+  - Nicolas         | 6 conta(s)
+  - Fernando        | 4 conta(s)
+  - Maria           | 3 conta(s)
+  - admin           | 2 conta(s)
+  - usuário         | 1 conta(s)
+  - root            | 1 conta(s)
+
+=================================================================
+3. CARREGAMENTO DE LOGS
+=================================================================
+
+ Resumo: 23 registro(s) válido(s) | 6 linhas ignorada(s)
+
+ Erros/Avisos encontrados durante a leitura:
+   - A data está errada, na linha: 12
+   - Aviso - Linha 20: dado faltando nas posições [2]
+   - Linha 24: erro nas colunas, vieram 6 de 4
+   - Aviso - Linha 29: dado faltando nas posições [3, 4]
+   - Aviso - Linha 31: dado faltando nas posições [1]
+   - Linha 32: erro nas colunas, vieram 2 de 4
+
+ Registros carregados:
+   ID   | DATA E HORA         | IP              | USUÁRIO      | STATUS
+  ----------------------------------------
+   1    | 2026-11-09 10:36:42 | 200.0.128.65    | Maria        | SUCESSO
+   2    | 2026-11-09 10:37:05 | 200.134.0.9     | Nicolas      | FALHA
+   3    | 2026-11-09 10:45:45 | 200.134.0.9     | Nicolas      | FALHA
+   4    | 2026-11-09 14:10:04 | 186.237.136.0   | Fernando     | FALHA
+   5    | 2026-11-09 16:26:48 | 192.0.2.10      | admin        | SUCESSO
+   6    | 2026-11-09 18:55:36 | 200.134.0.9     | Nicolas      | FALHA
+   7    | 2026-11-10 09:58:41 | 200.0.128.65    | Maria        | SUCESSO
+   8    | 2026-11-10 10:00:06 | 186.237.136.0   | Fernando     | SUCESSO
+   9    | 2026-11-10 11:35:37 | 192.0.2.10      | admin        | FALHA
+   10   | 2026-11-10 14:56:54 | 186.237.136.0   | Fernando     | SUCESSO
+   13   | 2026-11-10 15:21:13 | 200.134.0.9     | Nicolas      | FALHA
+   14   | 2026-11-10 16:48:45 | 198.51.100.20   | usuário      | FALHA
+   15   | 2026-11-11 08:05:32 | 200.0.128.65    | Maria        | FALHA
+   16   | 2026-11-11 09:24:54 | 192.0.2.10      | admin        | SUCESSO
+   17   | 2026-11-11 09:46:34 | 186.237.136.0   | Fernando     | FALHA
+   18   | 2026-11-11 12:30:00 | 200.134.0.9     | Nicolas      | FALHA
+   19   | 2026-11-11 15:36:45 | 200.0.128.65    | Maria        | FALHA
+   22   | 2026-11-11 17:25:24 | 203.0.113.50    | Fernando     | FALHA
+   25   | 2026-11-11 17:26:54 | 203.0.113.50    | Fernando     | FALHA
+   26   | 2026-11-11 17:28:36 | 203.0.113.50    | admin        | FALHA
+   27   | 2026-11-11 17:31:54 | 203.0.113.50    | root         | FALHA
+   28   | 2026-11-11 17:33:36 | 203.0.113.50    | Maria        | FALHA
+   30   | 2026-11-11 17:35:54 | 203.0.113.50    | Nicolas      | FALHA
